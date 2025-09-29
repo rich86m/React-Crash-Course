@@ -1,5 +1,7 @@
+
 function About() {
-    return <h1>FArt</h1>
+    return <h1>Fart</h1>
+    
 }
 
 export default About
